@@ -1,0 +1,6 @@
+node_modules/
+UI/node_modules/
+Backend/node_modules/
+build/
+.env
+.cache/

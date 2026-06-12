@@ -1,0 +1,6 @@
+echo [1/2] Launching Node Express Server...
+start "Ecourses Backend" cmd /k "cd Backend && npm run dev"
+
+echo [2/2] Launching React Client...
+start "Ecourses Client" cmd /k "cd UI && npm start"
+pause
